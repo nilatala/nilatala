@@ -37,7 +37,7 @@ Produto de dados multipágina desenvolvido em Power BI com modelagem dimensional
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Data Modeling](https://img.shields.io/badge/Star_Schema-1F4E78?style=for-the-badge)
 
-🔗 [Acessar projeto]([https://github.com/nilatala/SEU-REPOSITORIO-AURORA](https://github.com/nilatala/aurora-odontologia-bi-comercial))
+🔗 [Acessar projeto]([https://github.com/nilatala/SEU-REPOSITORIO-AURORA](https://github.com/nilatala/aurora-odontologia-bi-comercial)
 
 ---
 
