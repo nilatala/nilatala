@@ -27,6 +27,20 @@ Desenvolvo projetos práticos utilizando Python, SQL, estatística, Machine Lear
 
 ## 🚀 Projetos em Destaque
 
+### 🦷 Painel Analítico Rede Aurora Odontologia (Fases 1 e 2)
+Produto de dados multipágina desenvolvido em Power BI com modelagem dimensional em esquema estrela (Star Schema), tratamento de bases e metas mensais via Power Query, medidas DAX avançadas (`SWITCH`, `ISINSCOPE`, `USERELATIONSHIP`, `ALLSELECTED`), funil de orçamentos e alertas operacionais de governança.
+
+**Tecnologias:**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Data Modeling](https://img.shields.io/badge/Star_Schema-1F4E78?style=for-the-badge)
+
+🔗 [Acessar projeto]([https://github.com/nilatala/SEU-REPOSITORIO-AURORA](https://github.com/nilatala/aurora-odontologia-bi-comercial))
+
+---
+
 ### 💳 Classificação de Inadimplência: Análise de Modelos e Ajuste de Limiar
 Projeto de classificação de inadimplência utilizando Machine Learning, com comparação de modelos e análise do impacto de diferentes limiares de decisão sobre as métricas de desempenho.
 
